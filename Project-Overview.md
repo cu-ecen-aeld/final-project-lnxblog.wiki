@@ -45,7 +45,7 @@ Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-pr
 Application code will be hosted at [https://github.com/lnxblog/ecen_5713_final_project](https://github.com/lnxblog/ecen_5713_final_project)
 
 # Team project members: #
-Hemanth Nandish (Role: SW Engineer) | (Hemanth.Nandish@colorado.edu)[Hemanth.Nandish@colorado.edu]
+Hemanth Nandish (Role: SW Engineer) | [Hemanth.Nandish@colorado.edu](Hemanth.Nandish@colorado.edu)
 
 # Schedule Page #
 (Link)[]
