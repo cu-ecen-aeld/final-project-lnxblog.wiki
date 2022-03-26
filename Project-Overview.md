@@ -1,1 +1,53 @@
 # Overview #
+
+The procedure for flashing an operating system image for an embedded computer like the Raspberry Pi involves plugging the flash storage card into an SD card reader and flashing it. It would be more convenient to perform this OS update over an interface like Ethernet or Wifi thus avoiding the need to unplug and replug the SD card each time. The aim of this project is to provide the ability to update the Raspbian OS on a Rpi over an ethernet connection.
+
+**Goals**
+1. Implement functionality to update kernel image over Ethernet
+2. Implement functionality to update root filesystem over Ethernet
+
+**Motivation**
+1. Understand partitioning schemes used for booting an OS on Raspberry Pi
+2. Understand and leverage bootloaders for the booting procedure.
+2. Implement file transfer using sockets based on aesdsocket used in the assignments
+
+# Block Diagram #
+![final_proposal](https://user-images.githubusercontent.com/13454264/160255870-a4d116f5-a216-4024-b0e5-0393f6ac0516.jpg)
+![bootflow](https://user-images.githubusercontent.com/13454264/160255877-cff3be90-12ef-40a0-be39-dfc52b1e6c9e.jpg)
+
+# Target Build System #
+Buildroot
+
+# Hardware Platforms Used #
+Raspberry Pi 3B
+
+# Open Source Projects Used #
+1. [U-boot](https://source.denx.de/u-boot/u-boot)
+2. [BusyBox](https://busybox.net/)
+3. [QEMU](https://www.qemu.org/) (for testing purposes)
+
+# Previously Discussed Content #
+## Assignments ##
+Assignment 3 (Initramfs)
+Assignment 5 (Using Sockets)
+Assignment 4 (Buildroot setup)
+
+# New Content #
+1. Setting up U-Boot
+2. Managing disk partitions' content
+
+# Shared Material #
+N/A
+
+# Source Code Organization #
+Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-lnxblog](https://github.com/cu-ecen-aeld/final-project-lnxblog)
+
+Application code will be hosted at [https://github.com/lnxblog/ecen_5713_final_project](https://github.com/lnxblog/ecen_5713_final_project)
+
+# Team project members: #
+Hemanth Nandish (Role: SW Engineer) | (Hemanth.Nandish@colorado.edu)[Hemanth.Nandish@colorado.edu]
+
+# Schedule Page #
+(Link)[]
+
+
