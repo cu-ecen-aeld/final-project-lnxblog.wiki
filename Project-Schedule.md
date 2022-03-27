@@ -13,4 +13,4 @@ Please use these status icons for the status column:
 ## Project Backlog ##
 | Target Milestone | Status | Owner | Issue Link |
 |------------------|--------|-------|------------|
-| Sprint 1| :heavy_plus_sign:|Hemanth| |
+| Sprint 1| :heavy_plus_sign:|Hemanth| [Building U-Boot for Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/1) |
