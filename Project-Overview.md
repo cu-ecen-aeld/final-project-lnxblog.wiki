@@ -28,9 +28,9 @@ Raspberry Pi 3B
 
 # Previously Discussed Content #
 ## Assignments ##
-Assignment 3 (Initramfs)
-Assignment 5 (Using Sockets)
-Assignment 4 (Buildroot setup)
+1. Assignment 3 (Initramfs)
+2. Assignment 5 (Using Sockets)
+3. Assignment 4 (Buildroot setup)
 
 # New Content #
 1. Setting up U-Boot
@@ -48,6 +48,6 @@ Application code will be hosted at [https://github.com/lnxblog/ecen_5713_final_p
 Hemanth Nandish (Role: SW Engineer) | [Hemanth.Nandish@colorado.edu](Hemanth.Nandish@colorado.edu)
 
 # Schedule Page #
-(Link)[]
+(Link)[https://github.com/cu-ecen-aeld/final-project-lnxblog/wiki/Project-Schedule]
 
 
