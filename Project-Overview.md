@@ -48,6 +48,6 @@ Application code will be hosted at [https://github.com/lnxblog/ecen_5713_final_p
 Hemanth Nandish (Role: SW Engineer) | [Hemanth.Nandish@colorado.edu](Hemanth.Nandish@colorado.edu)
 
 # Schedule Page #
-(Link)[https://github.com/cu-ecen-aeld/final-project-lnxblog/wiki/Project-Schedule]
+[Link](https://github.com/cu-ecen-aeld/final-project-lnxblog/wiki/Project-Schedule)
 
 
