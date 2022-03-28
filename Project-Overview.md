@@ -1,6 +1,6 @@
 # Overview #
 
-The procedure for flashing an operating system image for an embedded computer like the Raspberry Pi involves plugging the flash storage card into an SD card reader and flashing it. It would be more convenient to perform this OS update over an interface like Ethernet or Wifi thus avoiding the need to unplug and replug the SD card each time. The aim of this project is to provide the ability to update the Raspbian OS on a Rpi over an ethernet connection.
+The procedure for flashing an operating system image for an embedded computer like the Raspberry Pi involves plugging the flash storage card into an SD card reader and flashing it. It would be more convenient to perform this OS update over an interface like Ethernet or Wifi thus avoiding the need to unplug and replug the SD card each time. The aim of this project is to provide the ability to update the Raspbian OS on a Rpi over an ethernet connection. A TCP/IP connection would be used to perform the file transfer between sockets.
 
 **Goals**
 1. Implement functionality to update kernel image over Ethernet
