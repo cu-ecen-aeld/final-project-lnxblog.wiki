@@ -14,4 +14,5 @@ Please use these status icons for the status column:
 | Target Milestone | Status | Owner | Issue Link |
 |------------------|--------|-------|------------|
 | Sprint 1| :heavy_plus_sign:|Hemanth| [Building U-Boot for Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/1) |
-| Sprint 1| :heavy_plus_sign: | Hemanth | [Setting initramfs for U-boot](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/2) |
+| Sprint 1| :heavy_plus_sign: | Hemanth | [Setup initramfs](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/2) |
+| Sprint 1| :heavy_plus_sign: | Hemanth | [Create boot partitions](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/3) |
