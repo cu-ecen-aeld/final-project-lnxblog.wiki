@@ -15,5 +15,5 @@ Please use these status icons for the status column:
 |------------------|--------|-------|------------|
 | Sprint 1| ✔️ |Hemanth| [Building U-Boot for Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/1) |
 | Sprint 2| ✔️ | Hemanth | [Setup initramfs](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/2) |
-| Sprint 3| ➕ | Hemanth | [Establish communication to Host](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/4) |
-| Sprint 3| ➕ | Hemanth | [Create boot partitions](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/3) |
+| Sprint 3| ✔️ | Hemanth | [Establish communication to Host](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/4) |
+| Sprint 3| ✔️ | Hemanth | [Create boot partitions](https://github.com/cu-ecen-aeld/final-project-lnxblog/issues/3) |
