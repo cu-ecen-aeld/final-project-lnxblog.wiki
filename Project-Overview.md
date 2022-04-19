@@ -1,15 +1,15 @@
 # Overview #
 
-The procedure for flashing an operating system image for an embedded computer like the Raspberry Pi involves plugging the flash storage card into an SD card reader and flashing it. It would be more convenient to perform this OS update over an interface like Ethernet or Wifi thus avoiding the need to unplug and replug the SD card each time. The aim of this project is to provide the ability to update the Raspbian OS on a Rpi over an ethernet connection. A TCP/IP connection would be used to perform the file transfer between sockets.
+The procedure for flashing an operating system image for an embedded computer like the Raspberry Pi involves plugging the flash storage card into an SD card reader and flashing it. It would be more convenient to perform this OS update over an interface like Ethernet or Wifi thus avoiding the need to unplug and replug the SD card each time. The aim of this project is to provide the ability to update the Raspbian OS on a Rpi over an ethernet connection. The tool will be developed as a shell script which will run within the initramfs.
 
 **Goals**
 1. Implement functionality to update kernel image over Ethernet
 2. Implement functionality to update root filesystem over Ethernet
 
 **Motivation**
-1. Understand partitioning schemes used for booting an OS on Raspberry Pi
+1. Understand partitioning schemes used for booting an OS on Raspberry Pi.
 2. Understand and leverage bootloaders for the booting procedure.
-2. Implement file transfer using sockets based on aesdsocket used in the assignments
+3. Develop a shell script that runs on the initramfs and performs the file transfer.
 
 # Block Diagram #
 ![final_proposal](https://user-images.githubusercontent.com/13454264/160255870-a4d116f5-a216-4024-b0e5-0393f6ac0516.jpg)
@@ -29,12 +29,12 @@ Raspberry Pi 3B
 # Previously Discussed Content #
 ## Assignments ##
 1. Assignment 3 (Initramfs)
-2. Assignment 5 (Using Sockets)
-3. Assignment 4 (Buildroot setup)
+2. Assignment 4 (Buildroot setup)
 
 # New Content #
-1. Setting up U-Boot
-2. Managing disk partitions' content
+1. Setting up U-Boot bootloader
+2. Setting up initramfs
+3. Filesystem and partitioning schemes
 
 # Shared Material #
 N/A
