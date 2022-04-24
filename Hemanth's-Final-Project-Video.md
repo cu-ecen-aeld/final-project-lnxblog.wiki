@@ -2,7 +2,7 @@
 This page provide's an overview of Hemanth Nandish contribution to the Remote OS update project
 
 # Video Outline
-[Video](https://drive.google.com/file/d/1lLiXZzcpCHlRknfJX3kRM13talOYoLve/view?usp=sharing)
+[Video](https://youtu.be/538lZHSleHo)
 
 The video demonstrates:
 
