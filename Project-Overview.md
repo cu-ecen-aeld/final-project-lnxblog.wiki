@@ -42,7 +42,12 @@ N/A
 # Source Code Organization #
 Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-lnxblog](https://github.com/cu-ecen-aeld/final-project-lnxblog)
 
-Application code will be hosted at [https://github.com/lnxblog/ecen_5713_final_project](https://github.com/lnxblog/ecen_5713_final_project)
+Detailed explanation of project at [https://github.com/lnxblog/ecen_5713_final_project](https://github.com/lnxblog/ecen_5713_final_project)
+
+# Future Work #
+1. Currently for entering into initramfs, the user needs to manually enter the command on the U-boot console. Automating this step will be beneficial for testing purposes.
+2. The kernel image being used for initramfs is the same one that is flashed. If this kernel gets corrupted during the update, the initramfs will fail to boot. A separate kernel for initramfs will make the tool more robust.
+3. Lastly a more generic framework is needed like the ones used in SWupate or Mender. Building binaries like U-boot with environment commands needs to be automated.
 
 # Team project members: #
 Hemanth Nandish (Role: SW Engineer) | [Hemanth.Nandish@colorado.edu](Hemanth.Nandish@colorado.edu)
